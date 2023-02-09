@@ -1,1 +1,2 @@
-Mocap design![Mocap](https://vvruspat.github.io/mobiquity-assessment/mobile-mocap.png)
+## Mocap design!
+[Mocap](https://vvruspat.github.io/mobiquity-assessment/mobile-mocap.png)
