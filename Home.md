@@ -1,5 +1,3 @@
-Welcome to the mobiquity-assessment wiki!
-
 ## [Requirements](https://github.com/vvruspat/mobiquity-assessment/wiki/Assessment-requirements)
 * [General requirements](https://github.com/vvruspat/mobiquity-assessment/wiki/Assessment-requirements#general-requirements)
 * [Functional requirements](https://github.com/vvruspat/mobiquity-assessment/wiki/Assessment-requirements#functional-requirements)
